@@ -1,0 +1,50 @@
+.product-image {
+  height: 200px;          /* Fix image height */
+  object-fit: cover;      /* Keep aspect ratio, crop excess */
+  border-radius: 100px;    /* Rounded corners */
+  transition: transform 0.3s; /* Smooth hover effect */
+}
+
+.card:hover {
+  transform: scale(1.05); /* Zoom on hover */
+}
+
+.card {
+  border: 3px solid black;           /* Remove default border */
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Soft shadow */
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);           /* Lift on hover */
+  box-shadow: 0 10px 25px #090909f3; /* Stronger shadow */
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: 1.2rem;
+  font-style: oblique;
+}
+
+.small-muted {
+  color: #3f4142;   /* Bootstrap muted text color */
+  font-size: 0.9rem;
+  font-style: initial;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 180px;  /* Adjust to make price + button align at bottom */
+}
+
+.button-primary {
+  border-radius: 5px;;
+}
+.button-primary:hover {
+  border-color: #0056b3;
+  background-color: wheat;
+}
