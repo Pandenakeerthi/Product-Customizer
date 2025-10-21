@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/Product-Customizer/static/css/main.5918906c.css",
+    "main.js": "/Product-Customizer/static/js/main.17446112.js",
+    "static/media/shoes.jpg": "/Product-Customizer/static/media/shoes.d01df771a18dd0177688.jpg",
+    "static/media/court.jpg": "/Product-Customizer/static/media/court.21bef1b50b36a9fa1ee7.jpg",
+    "static/media/wedding.jpg": "/Product-Customizer/static/media/wedding.83f3136c161f4e8b56bd.jpg",
+    "static/media/watch.jpg": "/Product-Customizer/static/media/watch.40ec03a9ebf59a419a3c.jpg",
+    "static/media/shirt.jpg": "/Product-Customizer/static/media/shirt.2ceb865191ed19d22a19.jpg",
+    "index.html": "/Product-Customizer/index.html",
+    "main.5918906c.css.map": "/Product-Customizer/static/css/main.5918906c.css.map",
+    "main.17446112.js.map": "/Product-Customizer/static/js/main.17446112.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5918906c.css",
+    "static/js/main.17446112.js"
+  ]
+}
